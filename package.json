@@ -9,6 +9,6 @@
     "start": "python -m http.server 8000"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   }
 }

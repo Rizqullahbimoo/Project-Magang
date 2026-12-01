@@ -127,12 +127,12 @@ python -m http.server 8000
 ## Pengujian
 
 ```bash
-npm test        # node --test, tanpa dependensi (Node 18+)
+npm test        # node --test, tanpa dependensi (Node 20+)
 ```
 
 24 unit test mencakup terbilang, validasi, pemilihan klausul, penomoran & rujukan,
 penyimpanan draf, undo/redo, dan impor Excel. Test dijalankan otomatis oleh
-GitHub Actions di Node 18, 20, dan 22 setiap kali ada push.
+GitHub Actions di Node 20 dan 22 setiap kali ada push.
 
 ## Teknologi
 
