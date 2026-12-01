@@ -148,5 +148,9 @@ tidak disertakan di repositori ini.
 
 ## Kontributor
 
-- **Muhammad Rizqullah Bimo** – Teknik Informatika ITERA
-- **Naufal Saqib Athaya** – Teknik Informatika ITERA
+| Nama | Peran |
+|---|---|
+| **Muhammad Rizqullah Bimo** | Developer: analisis alur manual, pengembangan aplikasi, pengujian |
+| **Naufal Saqib Athaya** | UI/UX Designer: perancangan antarmuka dan pengalaman pengguna |
+
+Keduanya mahasiswa Teknik Informatika ITERA, peserta program magang di PT PLNE.
