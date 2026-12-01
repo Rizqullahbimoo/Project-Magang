@@ -1,0 +1,14 @@
+{
+  "name": "doctemp",
+  "version": "2.0.0",
+  "description": "Sistem informasi pembuatan dokumen RKS pengadaan (Jasa Konsultansi & Konstruksi)",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
