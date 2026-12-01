@@ -1,0 +1,7 @@
+
+# Dokumen internal perusahaan (jangan dipublikasikan)
+*.xlsx
+*.docx
+~$*
+# Fixture uji berisi data fiktif (boleh dipublikasikan)
+!tests/fixtures/*.xlsx

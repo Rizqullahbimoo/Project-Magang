@@ -1,50 +1,141 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>DocTemp Simple Home</title>
-  <link rel="stylesheet" href="style.css"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DocTemp · Pembuat Dokumen RKS</title>
+  <meta name="description" content="Sistem informasi pembuatan dokumen Rencana Kerja dan Syarat-Syarat (RKS) pengadaan jasa konsultansi dan konstruksi." />
+  <link rel="icon" href="asset/logo-plne.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
+
 <body>
-  <div class="container home-layout-new">
-    <div class="sidebar home-sidebar-new">
-      <div class="logo home-logo-new">
-        <img src="asset/Logo PLNE.png" alt="PLN DocTemp Logo" />
-        <img src="asset/DocTemp Logo.png" alt="PLN DocTemp Logo" />
-      </div>
-      <a href="#" class="active"><i class="fas fa-home"></i> Home</a>
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="DocTemp beranda">
+      <img src="asset/logo-plne.png" alt="PT PLN Enjiniring" class="brand-plne" />
+      <span class="brand-divider"></span>
+      <img src="asset/logo-doctemp.png" alt="DocTemp" class="brand-app" />
+    </a>
+    <nav class="site-nav">
+      <a href="#dokumen">Dokumen</a>
+      <a href="#draf">Draf Saya</a>
+      <a href="#alur">Alur Kerja</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="eyebrow">Sistem Informasi Dokumen Pengadaan</span>
+      <h1>Susun dokumen <span>RKS</span> pengadaan dari satu form.</h1>
+      <p>
+        Isi data master sekali. Paragraf klausul menyesuaikan metode pengadaan secara otomatis,
+        pratinjau A4 tersusun saat Anda mengetik, lalu unduh ke Word atau PDF.
+      </p>
+    </section>
+
+    <section class="doc-grid" id="dokumen" aria-label="Pilih jenis dokumen">
+      <article class="doc-card" data-jenis="konsultansi">
+        <div class="doc-card-media">
+          <img src="asset/konsultansi.jpg" alt="" />
+          <span class="doc-card-tag">RKS</span>
+        </div>
+        <div class="doc-card-body">
+          <h2>Jasa Konsultansi</h2>
+          <p>Dokumen RKS untuk pengadaan jasa konsultansi: kajian, perencanaan, dan pendampingan.</p>
+          <ul class="doc-meta">
+            <li>6 BAB</li>
+            <li>Evaluasi kualitas &amp; biaya</li>
+            <li>Word &amp; PDF</li>
+          </ul>
+          <div class="doc-card-actions">
+            <a class="btn btn-primary btn-lg" href="editor.html?jenis=konsultansi">
+              <span>Buat dokumen baru</span><i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="doc-card" data-jenis="konstruksi">
+        <div class="doc-card-media">
+          <img src="asset/konstruksi.jpg" alt="" />
+          <span class="doc-card-tag">RKS</span>
+        </div>
+        <div class="doc-card-body">
+          <h2>Jasa Konstruksi</h2>
+          <p>Dokumen RKS untuk pengadaan pekerjaan konstruksi: gedung, gardu induk, dan infrastruktur.</p>
+          <ul class="doc-meta">
+            <li>6 BAB</li>
+            <li>Sistem gugur / nilai</li>
+            <li>Word &amp; PDF</li>
+          </ul>
+          <div class="doc-card-actions">
+            <a class="btn btn-primary btn-lg" href="editor.html?jenis=konstruksi">
+              <span>Buat dokumen baru</span><i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="draf" aria-labelledby="draf-title">
+      <span class="eyebrow">Draf Saya</span>
+      <h2 id="draf-title">Lanjutkan pekerjaan</h2>
+      <p class="section-note"><i class="fa-solid fa-lock"></i> Draf tersimpan di browser ini saja. Gunakan "Simpan draf ke file" di editor untuk memindahkannya.</p>
+      <div class="draft-list" id="draft-list"></div>
+    </section>
+
+    <section class="section" id="alur">
+      <span class="eyebrow">Alur Kerja</span>
+      <h2>Dari Excel + Mail Merge ke satu aplikasi web</h2>
+      <ol class="flow">
+        <li>
+          <h3>Isi data master</h3>
+          <p>Form terkelompok dengan validasi dan indikator kelengkapan.</p>
+          <span class="was"><i class="fa-solid fa-file-excel"></i>Sebelumnya: sheet "Pengisian"</span>
+        </li>
+        <li>
+          <h3>Klausul otomatis</h3>
+          <p>Paragraf penyampaian, evaluasi, dan pembayaran dipilih sesuai metode.</p>
+          <span class="was"><i class="fa-solid fa-file-excel"></i>Sebelumnya: rumus IF di sheet "Master"</span>
+        </li>
+        <li>
+          <h3>Pratinjau langsung</h3>
+          <p>Halaman A4, daftar isi, dan rujukan antar-BAB disusun otomatis.</p>
+          <span class="was"><i class="fa-solid fa-file-word"></i>Sebelumnya: Mail Merge Word</span>
+        </li>
+        <li>
+          <h3>Unduh &amp; simpan draf</h3>
+          <p>Ekspor ke Word/PDF. Draf tersimpan otomatis dan bisa dibagikan sebagai .json.</p>
+          <span class="was"><i class="fa-solid fa-folder"></i>Sebelumnya: file terkunci di satu laptop</span>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <span>Proyek magang · PT Prima Layanan Nasional Enjiniring</span>
+      <span>Muhammad Rizqullah Bimo &amp; Naufal Saqib Athaya · Teknik Informatika ITERA</span>
     </div>
+  </footer>
 
-    <div class="main home-main-new">
-      <div class="main-header home-main-header-new">
-        <h1>Resumes</h1>
+  <!-- Dialog konfirmasi -->
+  <dialog id="confirm-dialog" class="dialog dialog-sm">
+    <form method="dialog">
+      <h2 id="confirm-title"></h2>
+      <p id="confirm-message"></p>
+      <div class="dialog-actions">
+        <button value="cancel" class="btn btn-ghost">Batal</button>
+        <button value="ok" class="btn btn-danger" id="confirm-ok">Hapus</button>
       </div>
+    </form>
+  </dialog>
 
-      <div class="cards home-cards-new">
-        
-        <button class="card home-card-new" id="konsultansi-card" type="button"> 
-          <img src="asset/konsultansi.jpg" alt="Konsultasi" />
-          <p>Konsultasi</p>
-        </button>
-
-        <button class="card home-card-new" id="konstruksi-card" type="button"> 
-          <img src="asset/konstruksi.jpg" alt="Konstruksi" />
-          <p>Konstruksi</p>
-        </button>    
-
-      </div>
-    </div>
-  </div>
-
-  <script>
-    document.getElementById('konsultansi-card').addEventListener('click', () => {
-      window.location.href = 'konsultansi.html';
-    });
-    document.getElementById('konstruksi-card').addEventListener('click', () => {
-      window.location.href = 'konstruksi.html';
-    });
-  </script>
+  <script src="js/drafts.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>
